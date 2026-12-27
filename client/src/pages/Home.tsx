@@ -120,6 +120,7 @@ function Header() {
     { label: "Mujer Superpoderosa", href: "/mujer-superpoderosa", disabled: false },
     { label: "Meditación Ascendente®", href: "/meditacion-ascendente", disabled: true },
     { label: "KS Healing Systems®", href: "https://kshealing.com", disabled: false },
+    { label: "Sanación Energética Diaria", href: "https://sanacionenergeticadiaria.com/", disabled: false },
     { label: "DART", href: "https://kshealing.com/dart", disabled: false },
     { label: "Genética Sagrada", href: "https://kshealing.com/genetica-sagrada", disabled: false },
   ];
@@ -366,6 +367,16 @@ function FeaturedPrograms() {
             </article>
           ))}
         </div>
+        <article className="mt-6 grid items-center overflow-hidden rounded-xl border border-[#e1dfd6] bg-white md:grid-cols-2">
+          <img src="https://sanacionenergeticadiaria.com/images/sanacion-energetica-diaria.webp" alt="Sanación Energética Diaria con YOHEV" width={1280} height={720} loading="lazy" className="h-full w-full object-cover" />
+          <div className="p-6 sm:p-9">
+            <p className="mb-3 text-[11px] font-semibold uppercase tracking-wider text-[#966927]">Membresía · Práctica personal</p>
+            <h3 className="mb-3 font-serif text-3xl font-semibold leading-tight text-[#26332e]">Sanación Energética Diaria</h3>
+            <p className="mb-5 text-sm leading-relaxed text-[#53645c]">Un espacio de sanación energética online con el Dr. Erick Gurrola · YOHEV. Prácticas diarias de KS Healing, comunidad privada y encuentros grupales por Zoom, desde web o la app Ascendente.</p>
+            <a href="https://sanacionenergeticadiaria.com/" className="inline-flex min-h-11 items-center justify-center gap-2 rounded bg-[#263c32] px-4 py-3 text-center text-sm font-semibold text-white transition-colors hover:bg-[#3b5646]">Conoce Sanación Energética Diaria <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" /></a>
+            <p className="mt-3 text-xs text-[#53645c]">7 días gratis · Después US$59 al mes.</p>
+          </div>
+        </article>
       </div>
     </section>
   );
@@ -869,6 +880,7 @@ function Footer() {
                 { label: "CLARIMENTAL", href: "/clarimental" },
                 { label: "Todo Lo Bueno Me Sucede", href: "/todo-lo-bueno-me-sucede" },
                 { label: "KS Healing Systems®", href: "https://www.kshealing.com/" },
+                { label: "Sanación Energética Diaria", href: "https://sanacionenergeticadiaria.com/" },
                 { label: "Meditación Ascendente®", href: "/meditacion-ascendente" },
                 { label: "Todos los programas", href: "/programas" },
               ].map(item => (
